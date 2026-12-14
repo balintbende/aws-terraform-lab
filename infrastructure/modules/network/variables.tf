@@ -49,7 +49,7 @@ variable "vpc_enable_nat_gateway" {
 }
 
 variable "tags" {
-  description = "Tags to apply to resources created by vpc module."
+  description = "Tags to apply to resources created by this module."
   type        = map(string)
   default = {
     Terraform = "true"
